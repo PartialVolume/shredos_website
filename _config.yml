@@ -20,12 +20,12 @@ plugins:
 # --- Navigation Bar ---
 navbar-links:
   Home: "/"
-  Quick Start: "quickstart"
+  Quick Start: "quickstart.html"
   User Guide:
-    - Why Wipe a Disc: "how-to-wipe-your-pc-or-laptop-disc"
-    - Drive Selection: "drive-selection"
-    - Config: "configuration"
-  FAQ & Hardware: "faq"
+    - Why Wipe a Disc: "how-to-wipe-your-pc-or-laptop-disc.html"
+    - Drive Selection: "drive-selection.html"
+    - Config: "configuration.html"
+  FAQ & Hardware: "faq.html"
   Official GitHub: "https://github.com/PartialVolume/shredos.x86_64"
   Releases (Download): "https://github.com/PartialVolume/shredos.x86_64/releases"
 
