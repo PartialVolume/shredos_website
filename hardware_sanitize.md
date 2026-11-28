@@ -35,7 +35,7 @@ While inside the Sanitize menu, the top `Options` and `Statistics` panels remain
 
 Because firmware-level Sanitize operations permanently destroy all data across the entire physical media—including hidden and over-provisioned flash areas—`nwipe` requires explicit confirmation before issuing the command to the drive controller.
 
-1. **Confirmation Dialog:** After selecting an available Sanitize method (`Block Erase`, `Crypto Erase`, or `Overwrite`) and pressing <kbd>Space</kbd> or <kbd>Enter</kbd>, a confirmation prompt appears displaying the target device node, model, and serial number. Confirm the prompt to initiate the hardware purge, or press <kbd>ESC</kbd> to abort safely.
+1. **Confirmation Dialog:** After selecting an available Sanitize method (`Block Erase`, `Crypto Erase`, or `Overwrite`) and pressing <kbd>Enter</kbd>, a confirmation prompt appears displaying the target device node, model, and serial number. If you are sure press `e` to initiate the hardware purge, or press <kbd>ESC</kbd> to abort safely.
 
 ![nwipe Sanitize confirmation prompt](/assets/img/sanitize-confirmation.png){: .mx-auto.d-block }
 
