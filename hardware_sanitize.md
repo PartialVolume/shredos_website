@@ -13,7 +13,7 @@ Hardware Sanitize allows you to perform an interactive, standalone firmware-leve
 | **Clear** | Standard Software Overwrite (Zero Fill, PRNG Stream, DoD, etc.) | Writes patterns to all host-addressable logical sectors (LBAs) via the OS storage interface. | Erases user-accessible space only; cannot reach wear-leveling reserves, over-provisioned NAND, or remapped sectors. |
 | **Purge** | Hardware Sanitize (`Block Erase`, `Crypto Erase`, `Overwrite`) | Executes native drive-controller firmware commands to erase NAND blocks or destroy media encryption keys. | Erases all user data **and** hidden internal controller areas (over-provisioned pools, wear-leveling blocks, and remapped sectors). |
 
-To open the Sanitize menu, highlight a compatible drive on the main drive selection screen (indicated by the `└─ Secure Erase: Sanitize is available...` sub-line) and press the right arrow key (<kbd>→</kbd>) or <kbd>e</kbd>. Only one drive can be sanitized at a time.
+To open the Sanitize menu, highlight a compatible drive on the main drive selection screen (indicated by the `└─ Secure Erase: Sanitize is available...` sub-line) and press the right arrow key <kbd>→</kbd> or <kbd>e</kbd>. Only one drive can be sanitized at a time.
 
 > **Note:** Older SSDs and mechanical hard drives that do not implement the modern Sanitize command set cannot be erased through this menu. `nwipe` does not support the legacy ATA Security Erase (`SECURITY ERASE UNIT`) command found on early SATA drives; for older SSDs lacking Sanitize support, use `hdparm` from the ShredOS console (`ALT-F2`) instead.
 
@@ -35,7 +35,7 @@ While inside the Sanitize menu, the top `Options` and `Statistics` panels remain
 
 Because firmware-level Sanitize operations permanently destroy all data across the entire physical media—including hidden and over-provisioned flash areas—`nwipe` requires explicit confirmation before issuing the command to the drive controller.
 
-1. **Confirmation Dialog:** After selecting an available Sanitize method (`Block Erase`, `Crypto Erase`, or `Overwrite`) and pressing <kbd>Enter</kbd>, a confirmation prompt appears displaying the target device node, model, and serial number. If you are sure press **`e`** to initiate the hardware purge, or press <kbd>ESC</kbd> to abort safely.
+1. **Confirmation Dialog:** After selecting an available Sanitize method (`Block Erase`, `Crypto Erase`, or `Overwrite`) and pressing <kbd>Enter</kbd>, a confirmation prompt appears displaying the target device node, model, and serial number. If you are sure press <kbd>e</kbd> to initiate the hardware purge, or press <kbd>ESC</kbd> to abort safely.
 
 ![nwipe Sanitize confirmation prompt](/assets/img/sanitize-confirmation.png){: .mx-auto.d-block }
 
