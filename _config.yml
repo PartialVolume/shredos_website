@@ -22,8 +22,9 @@ navbar-links:
   Home: "/"
   Quick Start: "quickstart"
   User Guide:
-    - Why Wipe a Disc: how-to-wipe-your-pc-or-laptop-disc
+    - Why Wipe a Disc: "how-to-wipe-your-pc-or-laptop-disc"
     - Drive Selection: "drive-selection"
+    - Config: "configuration"
   FAQ & Hardware: "faq"
   Official GitHub: "https://github.com/PartialVolume/shredos.x86_64"
   Releases (Download): "https://github.com/PartialVolume/shredos.x86_64/releases"
