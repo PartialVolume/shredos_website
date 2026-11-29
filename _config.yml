@@ -26,9 +26,12 @@ navbar-links:
     - Drive Selection: "drive-selection.html"
     - Sanitize: hardware_sanitize.html
     - Config: "configuration.html"
-  FAQ & Hardware: "faq.html"
-  Official GitHub: "https://github.com/PartialVolume/shredos.x86_64"
-  Releases (Download): "https://github.com/PartialVolume/shredos.x86_64/releases"
+  Adanced:
+    - How To Set Persistent Defaults: "persistent-nwipe-options-via-kernel-command-line.html"
+  Resources:
+    - FAQ & Hardware: "faq.html"
+    - Official GitHub: "https://github.com/PartialVolume/shredos.x86_64"
+    - Releases (Download): "https://github.com/PartialVolume/shredos.x86_64/releases"
 
 # --- Branding & Colors ---
 # Uncomment once you place logo and screenshot PNGs in assets/img/
