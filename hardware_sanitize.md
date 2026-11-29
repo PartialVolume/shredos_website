@@ -6,12 +6,12 @@ seo_title: ShredOS native NVMe and ATA Sanitize operations NIST SP 800-88 Rev.1
 ---
 
 ### 1. Overview
-Hardware Sanitize allows you to perform an interactive, standalone firmware-level **Purge** (as defined in **NIST SP 800-88 Rev. 1**, *Guidelines for Media Sanitization*) on modern NVMe SSDs and SATA SSDs that support the native Sanitize command set. Unlike traditional block-level overwrite methods—which achieve a NIST **Clear** by writing patterns through the host interface and cannot reach over-provisioned flash blocks, wear-leveling pools, or remapped spare sectors—native Sanitize instructs the drive controller itself to erase or cryptographically scramble all user data and internal flash mapping areas at the hardware level.
+Hardware Sanitize allows you to perform an interactive, standalone firmware-level **Purge** (as defined in **NIST SP 800-88 Rev. 1**, *Guidelines for Media Sanitization*) on modern NVMe SSDs and SATA SSDs that support the native Sanitize command set. Unlike traditional block-level overwrite methods—which achieve a NIST **Clear** by writing patterns through the host interface and cannot reach over-provisioned flash blocks, wear leveling pools, or remapped spare sectors native Sanitize instructs the drive controller itself to erase or cryptographically scramble all user data and internal flash mapping areas at the hardware level.
 
 | NIST 800-88 Level | `nwipe` Method | How It Works | SSD / NVMe Coverage |
 | :--- | :--- | :--- | :--- |
 | **Clear** | Standard Software Overwrite (Zero Fill, PRNG Stream, DoD, etc.) | Writes patterns to all host-addressable logical sectors (LBAs) via the OS storage interface. | Erases user-accessible space only; cannot reach wear-leveling reserves, over-provisioned NAND, or remapped sectors. |
-| **Purge** | Hardware Sanitize (`Block Erase`, `Crypto Erase`, `Overwrite`) | Executes native drive-controller firmware commands to erase NAND blocks or destroy media encryption keys. | Erases all user data **and** hidden internal controller areas (over-provisioned pools, wear-leveling blocks, and remapped sectors). |
+| **Purge** | Hardware Sanitize (`Block Erase`, `Crypto Erase`, `Overwrite`) | Executes native drive-controller firmware commands to erase NAND blocks or destroy media encryption keys. | Erases all user data **and** hidden internal controller areas (over provisioned pools, wear-leveling blocks, and remapped sectors). |
 
 To open the Sanitize menu, highlight a compatible drive on the main drive selection screen (indicated by the `└─ Secure Erase: Sanitize is available...` sub-line) and press the right arrow key <kbd>→</kbd> or <kbd>e</kbd>. Only one drive can be sanitized at a time.
 
@@ -33,7 +33,7 @@ While inside the Sanitize menu, the top `Options` and `Statistics` panels remain
 
 ### 3. Confirmation Prompt & Sanitize Progress
 
-Because firmware-level Sanitize operations permanently destroy all data across the entire physical media—including hidden and over-provisioned flash areas—`nwipe` requires explicit confirmation before issuing the command to the drive controller.
+Because firmware level Sanitize operations permanently destroy all data across the entire physical media including hidden and over-provisioned flash areas. `nwipe` requires explicit confirmation before issuing the command to the drive controller.
 
 1. **Confirmation Dialog:** After selecting an available Sanitize method (`Block Erase`, `Crypto Erase`, or `Overwrite`) and pressing <kbd>Enter</kbd>, a confirmation prompt appears displaying the target device node, model, and serial number. If you are sure press <kbd>e</kbd> to initiate the hardware purge, or press <kbd>ESC</kbd> to abort safely.
 
