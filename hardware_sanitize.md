@@ -6,7 +6,7 @@ seo_title: ShredOS native NVMe and ATA Sanitize operations NIST SP 800-88 Rev.1
 ---
 
 ### 1. Overview
-Hardware Sanitize allows you to perform an interactive, standalone firmware-level **Purge** (as defined in **NIST SP 800-88 Rev. 1**, *Guidelines for Media Sanitization*) on modern NVMe SSDs and SATA SSDs that support the native Sanitize command set. Unlike traditional block-level overwrite methods—which achieve a NIST **Clear** by writing patterns through the host interface and cannot reach over-provisioned flash blocks, wear leveling pools, or remapped spare sectors native Sanitize instructs the drive controller itself to erase or cryptographically scramble all user data and internal flash mapping areas at the hardware level.
+Hardware Sanitize allows you to perform an interactive, standalone firmware-level **Purge** (as defined in **NIST SP 800-88 Rev. 1**, *Guidelines for Media Sanitization*) on modern NVMe SSDs and SATA SSDs that support the native Sanitize command set. Unlike traditional block level overwrite methods, which achieve a NIST **Clear** by writing patterns through the host interface and cannot reach over provisioned flash blocks, wear leveling pools, or remapped spare sectors native Sanitize instructs the drive controller itself to erase or cryptographically scramble all user data and internal flash mapping areas at the hardware level.
 
 | NIST 800-88 Level | `nwipe` Method | How It Works | SSD / NVMe Coverage |
 | :--- | :--- | :--- | :--- |
@@ -26,8 +26,8 @@ While inside the Sanitize menu, the top `Options` and `Statistics` panels remain
 **Main Panel `NVMe Sanitize` / `ATA Sanitize`**
 
 * **Controller / Device Header (`Controller: /dev/nvme0 (Model / Serial) [0x00]`):** Displays the Linux controller or device node, the drive's model string and hardware serial number, and the drive's current sanitize status/capability flags in hexadecimal.
-* **Block Erase:** Instructs the drive's flash translation layer (FTL) to perform a low-level physical block erase across all NAND flash blocks, including over-provisioned areas and unmapped spare blocks not reachable by standard host writes. Completes significantly faster than a full-disk software overwrite.
-* **Crypto Erase:** Performs a cryptographic erase by regenerating or destroying the internal media encryption key (MEK) used by self-encrypting drives (SEDs), instantly rendering all stored data mathematically unrecoverable. Displayed greyed out with `(n/a)` if the drive controller does not support Cryptographic Erase.
+* **Block Erase:** Instructs the drive's flash translation layer (FTL) to perform a low-level physical block erase across all NAND flash blocks, including over-provisioned areas and unmapped spare blocks not reachable by standard host writes. Completes significantly faster than a full, disk software overwrite.
+* **Crypto Erase:** Performs a cryptographic erase by regenerating or destroying the internal media encryption key (MEK) used by self encrypting drives (SEDs), instantly rendering all stored data mathematically unrecoverable. Displayed greyed out with `(n/a)` if the drive controller does not support Cryptographic Erase.
 * **Overwrite:** Instructs the drive controller to internally overwrite all physical media blocks with a fixed data pattern managed directly by the drive's firmware rather than over the host bus. Displayed greyed out with `(n/a)` if the drive firmware does not support native Sanitize Overwrite.
 * **Exit Failure Mode:** Clears a persistent Sanitize Failure state on a drive whose previous hardware sanitize operation was interrupted (for example, by an unexpected power loss) or failed to complete, allowing the controller to resume normal operation or retry a sanitize command.
 
