@@ -109,21 +109,28 @@ menuentry "ShredOS" {
 
 ---
 
-## Configuring ShredOS Kernel Parameters
+## Configuring ShredOS Parameters
 
 In addition to `nwipe_options="..."`, ShredOS supports several standalone kernel command line parameters that control keyboard layout, boot drive exclusion, pre/post-wipe hook scripts, and network transfers over FTP, TFTP, or HTTP. These parameters sit **outside** the `nwipe_options` quotes on the `linux /boot/bzImage` line.
 
-| Parameter | Syntax / Example | Description |
-| :--- | :--- | :--- |
-| `loadkeys` | `loadkeys=uk` | Sets the console keyboard layout before `nwipe` starts (e.g., `uk`, `de`, `fr`, `es`). |
-| `shredos_exclude_boot_disc` | `shredos_exclude_boot_disc="yes"` | Excludes the ShredOS boot drive from `nwipe`'s device list and `--autonuke` (equivalent to placing `/exclude_disc.txt` on the boot drive). |
-| `shredos_autoreboot` | `shredos_autoreboot="enable"` | Automatically reboots the system once `nwipe` and all file transfers succeed. Automatically adds `--nowait` to `nwipe` if not already specified. |
-| `shredos_config` | `shredos_config="ftp:192.168.0.2:/data/:user:pass"` | Downloads `nwipe.conf`, `nwipe_customers.csv`, and `logo.jpg` from an `ftp` or `tftp` server before `nwipe` starts, and uploads updated config files, `dmesg.txt`, and `transfer.log` upon exit. |
-| `shredos_output` | `shredos_output="ftp:192.168.0.2:/logs/:user:pass"` | Uploads generated PDF erasure certificates (`*.pdf`) and logs (`nwipe_log*.txt`) to an `ftp` or `tftp` server after `nwipe` exits instead of saving to USB. |
-| `shredos_pre_wipe` | `shredos_pre_wipe="http://192.168.0.2/pre.sh --arg1"` | Downloads a shell script via `wget` to `/tmp/pre_wipe.sh` and runs it with any specified arguments before `nwipe` starts. If the download fails, `nwipe` will not launch. |
-| `shredos_post_wipe` | `shredos_post_wipe="http://192.168.0.2/post.sh --arg1"` | Downloads a shell script via `wget` to `/tmp/post_wipe.sh` before `nwipe` starts and runs it after `nwipe` and log transfers complete. |
-| `lftp` | `lftp="open 192.168.1.60; user joe pass; mput nwipe_*.txt"` | Runs custom `lftp -c` commands after `nwipe` completes and moves transferred logs to `/exported/`. |
-| `http_post_url` | `http_post_url="http://192.168.0.2/upload"` | Uploads the completed `nwipe` text log file via an HTTP `PUT` request using `wget` and moves it to `/exported/`. |
+* **`loadkeys`** (`loadkeys=uk`)
+  Sets the console keyboard layout before `nwipe` starts (e.g., `uk`, `de`, `fr`, `es`).
+* **`shredos_exclude_boot_disc`** (`shredos_exclude_boot_disc="yes"`)
+  Excludes the ShredOS boot drive from `nwipe`'s device list and `--autonuke` (equivalent to placing `/exclude_disc.txt` on the boot drive).
+* **`shredos_autoreboot`** (`shredos_autoreboot="enable"`)
+  Automatically reboots the system once `nwipe` and all file transfers succeed. Automatically adds `--nowait` to `nwipe` if not already specified.
+* **`shredos_config`** (`shredos_config="ftp:192.168.0.2:/data/:user:pass"`)
+  Downloads `nwipe.conf`, `nwipe_customers.csv`, and `logo.jpg` from an `ftp` or `tftp` server before `nwipe` starts, and uploads updated config files, `dmesg.txt`, and `transfer.log` upon exit.
+* **`shredos_output`** (`shredos_output="ftp:192.168.0.2:/logs/:user:pass"`)
+  Uploads generated PDF erasure certificates (`*.pdf`) and logs (`nwipe_log*.txt`) to an `ftp` or `tftp` server after `nwipe` exits instead of saving to USB.
+* **`shredos_pre_wipe`** (`shredos_pre_wipe="http://192.168.0.2/pre.sh --arg1"`)
+  Downloads a shell script via `wget` to `/tmp/pre_wipe.sh` and runs it with any specified arguments before `nwipe` starts. If the download fails, `nwipe` will not launch.
+* **`shredos_post_wipe`** (`shredos_post_wipe="http://192.168.0.2/post.sh --arg1"`)
+  Downloads a shell script via `wget` to `/tmp/post_wipe.sh` before `nwipe` starts and runs it after `nwipe` and log transfers complete.
+* **`lftp`** (`lftp="open 192.168.1.60; user joe pass; mput nwipe_*.txt"`)
+  Runs custom `lftp -c` commands after `nwipe` completes and moves transferred logs to `/exported/`.
+* **`http_post_url`** (`http_post_url="http://192.168.0.2/upload"`)
+  Uploads the completed `nwipe` text log file via an HTTP `PUT` request using `wget` and moves it to `/exported/`.
 
 ### Formatting `shredos_config` and `shredos_output`
 
