@@ -6,6 +6,7 @@
     margin-left: 0;
 }
 
+/* This css is to make the ``` blocks looks nicer.
 pre,
 div.highlighter-rouge pre.highlight,
 figure.highlight pre {
@@ -16,4 +17,20 @@ figure.highlight pre {
     font-size: 0.9rem;
     line-height: 1.45;
     overflow-x: auto;
+}
+
+/* Make Markdown tables horizontally scrollable on narrow viewports */
+table {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Allow long inline code strings inside tables to wrap if needed */
+table td code,
+table th code {
+    word-break: break-word;
+    white-space: normal;
 }
