@@ -160,4 +160,36 @@ Once you have selected your target drives (marked with <span style="background-c
 * **Case-sensitive confirmation:** Requiring a capital **`S`** prevents accidental erasure from a stray lowercase keypress while navigating the menu.
 * **Pre-flight check:** Before pressing **`Shift + S`**, double-check the selected drive models, serial numbers, and capacities on the drive selection screen, as all existing data on the selected disks will be permanently overwritten once the process begins and cannot be recovered.
 
-![Placeholder: Screenshot of nwipe active wipe progress screen after pressing Shift + S](images/nwipe-wipe-started.png)
+<video controls loop muted playsinline width="100%">
+  <source src="assets/img/progress.webm" type="video/webm">
+  <source src="assets/img/progress.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+
+## 8. Upon Completion of the Wipe
+
+Once **all** selected drives have finished wiping, `nwipe` will stop updating the progress bars and display a final summary status for each disk, indicating whether the erasure succeeded or failed due to hardware errors.
+
+Before shutting down or removing the drives, carefully inspect the **Errors** and **Retries** counters reported on the completion screen:
+
+* **Clean Completion (`0` Errors, `0` Retries):** Every logical block on the drive was written (and verified, if enabled) without issue. The drive's media and interface are healthy, and the erasure is complete.
+* **Retries (`> 0` Retries, `0` Errors):** A retry occurs when the kernel or drive controller encounters a temporary read/write hiccup (such as a loose cable, transient bus reset, or a weak sector that required multiple attempts before succeeding). While a small number of retries with zero final errors means all blocks were eventually overwritten, it is an early warning sign of a degrading cable, power connection, or failing disk surface.
+* **Errors (`> 0` Errors):** An error indicates that `nwipe` was unable to write to or verify one or more sectors on the drive (commonly caused by bad blocks, media exhaustion, or a drive dropping offline mid-wipe). **If a drive reports any errors, its data has not been completely erased.** Sensitive data may still reside in the unreadable or unreached sectors. A drive that fails with errors should not be trusted for reuse and should be physically destroyed (such as shredding or crushing) if it held confidential data.
+
+**Do not power off the system at this stage.** No PDF erasure certificates have been created yet. Look at the status bar at the bottom of the screen, which will display `"Press return to create the PDF documents"`.
+
+Pressing **`Return`** (`Enter`) generates the PDF certificates and, provided a writable USB drive is plugged in (such as your ShredOS boot drive), automatically saves the following files to it:
+* PDF erasure certificates
+* `nwipe` session log files
+* Kernel `dmesg` diagnostic data
+* `nwipe.conf` and `nwipe_customers.csv` configuration files
+
+If you have preconfigured `nwipe` / ShredOS to upload erasure certificates and logs to a remote server, pressing **`Return`** (`Enter`) will also trigger that upload automatically.
+
+> **Note:** If PDF certificate generation has been disabled in `nwipe` (for example, via the configuration menu or in `nwipe.conf`), `nwipe` will skip creating any PDF reports. However, you should still press **`Return`** (`Enter`) to exit cleanly so that your `nwipe` session log, `dmesg` output, and configuration files are flushed to the writable USB drive (and uploaded to your server, if configured) before powering off.
+
+<video controls loop muted playsinline width="100%">
+  <source src="assets/img/pdf-creation-and-exit.webm" type="video/webm">
+  <source src="assets/img/pdf-creation-and-exit.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
