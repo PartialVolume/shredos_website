@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Hardware Sanitize
+title: Sanitize (Purge NIST 800-88)
 subtitle: ShredOS native NVMe and ATA Sanitize operations NIST SP 800-88 Rev.1
 seo_title: ShredOS native NVMe and ATA Sanitize operations NIST SP 800-88 Rev.1
 ---
