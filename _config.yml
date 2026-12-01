@@ -24,7 +24,8 @@ navbar-links:
   User Guide:
     - Why Wipe a Disc: "how-to-wipe-your-pc-or-laptop-disc.html"
     - Drive Selection: "drive-selection.html"
-    - Sanitize: hardware_sanitize.html
+    - Wipe (Clear): "wipe-and-clear-options.html"
+    - Sanitize (Purge): hardware_sanitize.html
     - Config: "configuration.html"
   Adanced:
     - How To Set Persistent Defaults: "persistent-nwipe-options-via-kernel-command-line.html"
