@@ -19,7 +19,7 @@ seo_title: ShredOS Official Free Disk Wipe & Data Erasure Software
 | Feature | Details |
 | :--- | :--- |
 | **Wipe Engine** | Boots directly into **nwipe** with an interactive ncurses interface or fully unattended `nwipe.conf` automation. |
-| **Erasure Standards** | DoD 5220.22-M 7 pass & 3 pass, HMG IS5 Enhanced, Gutmann, PRNG Stream, Schneier 7-pass, RCMP TSSIT OPS-II, BMB21-2019, Zero Fill, Verify Ones, Verify Zeros, plus NIST SP 800-88 Rev. 1 Clear/Purge, **Hardware-Native Sanitize** (ATA Secure Erase & NVMe Block/Crypto Erase). |
+| **Erasure Standards** | DoD 5220.22-M 7 pass & 3 pass, HMG IS5 Enhanced, Gutmann, PRNG Stream, Schneier 7-pass, RCMP TSSIT OPS-II, BMB21-2019, Zero Fill, ones fill, Verify Ones, Verify Zeros, plus NIST SP 800-88 Rev. 1 Clear/Purge, **Hardware-Native Sanitize** (ATA Secure Erase & NVMe Block/Crypto Erase). |
 | **Broad Hardware Support** | Full support for NVMe, SATA, PATA/IDE, SAS, SCSI, USB enclosures, and enterprise HBAs / Intel VMD controllers. |
 | **Audit-Ready Certificates** | Automatically writes detailed PDF erasure certificates (with speed and temperature graphs) and JSON/text logs back to the boot USB drive by default or uploaded using ssh/ftp/tftp/http. |
 | **Built-In Diagnostics** | Multi-console tools (`ALT+F1` to `ALT+F5`) including raw hex disk inspection [shredos_hexviewer](https://github.com/PartialVolume/shredos_hexviewer) ALT+F5, [SmartDMT smart data viewer](https://github.com/desertwitch/smartdmt) (ALT+F4), `smartctl`, `hdparm` HPA/DCO checks, `OpenSeaChest`, `SG3_Utils`, `nvme_cli` |
