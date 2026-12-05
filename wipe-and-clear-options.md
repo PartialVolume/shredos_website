@@ -57,7 +57,7 @@ Modern drives pack magnetic domains so densely, and rely on complex Partial Resp
 
 ### Why Multi-Pass Methods Existed (The MFM Era)
 
-You will notice several multi-pass algorithms in the menu, such as **DoD 5220.22-M (3-pass)**, **DoD Short**, and the **Gutmann Method (35-pass)**.
+You will notice several multi-pass algorithms in the menu, such as **DoD 5220.22-M (7-pass)**, **DoD Short (3-pass)**, and the **Gutmann Method (35-pass)**.
 
 * **Historical Context:** These methods were designed in the **1980s and early 1990s** (specifically formalized in Peter Gutmann's 1996 paper) to target older **MFM (Modified Frequency Modulation)** and **RLL (Run-Length Limited)** drives (circa **1980 to 1990**).
 
