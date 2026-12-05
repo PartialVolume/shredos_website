@@ -23,7 +23,14 @@ seo_title: ShredOS Official Free Disk Wipe & Data Erasure Software
 | **Broad Hardware Support** | Full support for NVMe, SATA, PATA/IDE, SAS, SCSI, USB enclosures, and enterprise HBAs / Intel VMD controllers. |
 | **Audit-Ready Certificates** | Automatically writes detailed PDF erasure certificates (with speed and temperature graphs) and JSON/text logs back to the boot USB drive by default or uploaded using ssh/ftp/tftp/http. |
 | **Built-In Diagnostics** | Multi-console tools (`ALT+F1` to `ALT+F5`) including raw hex disk inspection [shredos_hexviewer](https://github.com/PartialVolume/shredos_hexviewer) ALT+F5, [SmartDMT smart data viewer](https://github.com/desertwitch/smartdmt) (ALT+F4), `smartctl`, `hdparm` HPA/DCO checks, `OpenSeaChest`, `SG3_Utils`, `nvme_cli` |
-| **100% Free & Open Source** | Licensed under GPLv2. No ads, no telemetry, no nagware, and no artificial drive size limits. |
+| **100% Free & Open Source** | No ads, no telemetry, no nagware, and no artificial drive size limits. |
+
+---
+
+### License & No Warranty
+**Disclaimer:** ShredOS is a bootable aggregate distribution comprising thousands of third-party open-source programs (including Buildroot, the Linux kernel, and nwipe). No single overarching license covers the entire compilation; each included component remains subject to its own individual license terms.
+
+**No Warranty:** ShredOS is distributed in the hope that it will be useful, but is provided "AS IS" with NO WARRANTY OF ANY KIND, express or implied, including but not limited to the implied warranties of merchantability, fitness for a particular purpose, and non-infringement, to the fullest extent permitted by applicable law. By using ShredOS, you do so strictly at your own risk. Neither the ShredOS project nor its contributors shall be held liable for accidental data loss or damages arising from its use.
 
 ---
 
