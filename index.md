@@ -45,7 +45,7 @@ seo_title: ShredOS Official Free Disk Wipe & Data Erasure Software
 ### Frequently Asked Questions
 
 **Is ShredOS completely free and open-source?**
-Yes. ShredOS and `nwipe` are 100% free, open-source software. There are no commercial paywalls, drive capacity restrictions, or feature locks. See [License and No Warranty](https://github.com/PartialVolume/shredos_website/edit/main/index.md#license--no-warranty)
+Yes. ShredOS and `nwipe` are 100% free, open-source software. There are no commercial paywalls, drive capacity restrictions, or feature locks. See [License and No Warranty](https://shredos.com/#license--no-warranty)
 
 **How is ShredOS different from DBAN?**
 DBAN has not been updated since 2015 and lacks support for modern UEFI systems, NVMe SSDs, USB 3.x controllers, and hardware-level sanitization. ShredOS is actively maintained with modern Linux kernels, full UEFI boot support, native NVMe/ATA Sanitize commands, and automated PDF erasure certificates.
