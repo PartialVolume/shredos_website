@@ -2,7 +2,6 @@
 title: ShredOS
 description: Official open-source bootable disk wipe software and Linux data erasure distribution powered by nwipe.
 author: PartialVolume
-# Use these when ready to go live with shredos.com
 url: "https://shredos.com"
 baseurl: ""
 
@@ -26,7 +25,9 @@ navbar-links:
     - Drive Selection: "drive-selection.html"
     - Wipe (Clear): "wipe-and-clear-options.html"
     - Sanitize (Purge): hardware_sanitize.html
+    - PDF Certificates: pdf-certificates.html
     - Config: "configuration.html"
+    - License No Warranty: "shredos_license_no_warranty_page.html"
   Adanced:
     - How To Set Persistent Defaults: "persistent-nwipe-options-via-kernel-command-line.html"
   Resources:
