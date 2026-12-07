@@ -21,7 +21,14 @@ Before diving into individual sections, it helps to understand how `nwipe` organ
 * **System-Level Certificate:** Summarizes the host hardware (motherboard, BIOS/UEFI, CPU, chassis serial number, and memory) alongside a consolidated table of every drive erased during that session. This is ideal when decommissioning an entire server or workstation as a single asset.
 * **Disk-Focused Certificate:** Dedicates a full multi-page report to each individual storage device. In addition to chain-of-custody metadata and erasure verification, each disk report includes post-wipe SMART attributes alongside high-resolution speed and temperature profile graphs.
 
-![Placeholder: Screenshot comparing the layout of a System Certificate and a Disk-Focused Certificate](images/pdf-certificate-overview.png)
+![Screenshot of the layout of a System Focused Certificate](assets/img/PDF-system-focused-page-1.png){: .mx-auto.d-block }
+
+**Example of a System Focused PDF Certificate - anonymized** 
+---
+
+![Screenshot of the layout of a Disk Focused Certificate](assets/img/PDF-disk-focused-page-1.png){: .mx-auto.d-block }
+
+**Example of a Disk Focused PDF Certificate - anonymized** 
 
 ---
 
