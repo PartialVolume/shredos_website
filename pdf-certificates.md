@@ -23,12 +23,17 @@ Before diving into individual sections, it helps to understand how `nwipe` organ
 
 ![Screenshot of the layout of a System Focused Certificate](assets/img/PDF-system-focused-page-1.png){: .mx-auto.d-block }
 
-**Example of a System Focused PDF Certificate - anonymized** 
+<p align="center">
+Example of a System Focused PDF Certificate - anonymized
+</p>
+
 ---
 
 ![Screenshot of the layout of a Disk Focused Certificate](assets/img/PDF-disk-focused-page-1.png){: .mx-auto.d-block }
 
-**Example of a Disk Focused PDF Certificate - anonymized** 
+<p align="center">
+Example of a Disk Focused PDF Certificate - anonymized
+</p>
 
 ---
 
