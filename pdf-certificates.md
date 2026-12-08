@@ -55,8 +55,6 @@ The first page of the certificate establishes **who** performed the erasure, **w
 * **Erasure Method & Verification Details:** Records the exact algorithm or hardware command used (such as PRNG Stream, DoD Short, ATA Secure Erase, or NVMe Sanitize), the number of passes/rounds, the PRNG algorithm selected, verification status, start/end timestamps, total duration, and average throughput.
 * **Pass / Fail Status Banner:** Clearly highlights whether the drive completed with **0 Errors** and **0 Retries**. Any non-zero error count marks the erasure as failed/incomplete, flagging that unreadable sectors may still retain data.
 
-![Placeholder: Screenshot of Page 1 of an nwipe Disk-Focused PDF Certificate showing hardware identity and pass/fail status](images/pdf-certificate-page1.png)
-
 ---
 
 ## 3. SMART Telemetry Data
@@ -70,8 +68,6 @@ Reviewing the SMART table alongside the erasure result helps technicians separat
 * **Power-On Hours & Power Cycle Count:** Useful for estimating remaining service life when grading drives for resale or internal reuse.
 * **Media Wearout Indicator / Percentage Used (SSD & NVMe):** Reports remaining flash endurance so solid-state drives near the end of their write lifecycle can be identified immediately.
 * **Drive Temperature (Current / Min / Max):** Confirms whether the drive operated within safe thermal limits throughout the sustained full-disk write workload.
-
-![Placeholder: Screenshot of the SMART telemetry section in an nwipe PDF certificate](images/pdf-certificate-smart.png)
 
 ---
 
