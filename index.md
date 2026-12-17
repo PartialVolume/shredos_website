@@ -51,7 +51,7 @@ Yes. ShredOS and `nwipe` are 100% free, open-source software. There are no comme
 DBAN has not been updated since 2015 and lacks support for modern UEFI systems, NVMe SSDs, USB 3.x controllers, and hardware-level sanitization. ShredOS is actively maintained with modern Linux kernels, full UEFI boot support, native NVMe/ATA Sanitize commands, and automated PDF erasure certificates.
 
 **Can ShredOS securely wipe SSDs and NVMe drives?**
-Yes. Alongside multi-pass and single-pass software overwrites, `nwipe` supports firmware-level **ATA Secure Erase / Enhanced Secure Erase** for SATA SSDs and **NVMe Sanitize (Block Erase and Crypto Erase)** for NVMe drives, clearing over-provisioned flash blocks that software writes cannot reach.
+Yes. Alongside multi-pass and single-pass software overwrites, nwipe natively supports modern firmware-level Sanitize (Block Erase and Crypto Erase) supported by modern SSD/NVMe drives, in the Nwipe GUI, clearing over-provisioned flash blocks that software writes cannot reach. For older SSDs, ATA Secure Erase and Enhanced Secure Erase are available via command line tools, though they are not currently supported in the nwipe GUI.
 
 **Does ShredOS support UEFI and Secure Boot?**
 ShredOS supports native **UEFI** booting (on 64-bit `x86_64` builds) as well as legacy BIOS/CSM mode. However, the ShredOS bootloader is not signed for **Secure Boot**, so Secure Boot must be disabled in your system's UEFI/BIOS firmware settings before booting from the ShredOS USB drive.
