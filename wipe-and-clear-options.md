@@ -179,7 +179,7 @@ Before shutting down or removing the drives, carefully inspect the **Errors** an
 **Do not power off the system at this stage.** No PDF erasure certificates have been created yet. Look at the status bar at the bottom of the screen, which will display `"Press return to create the PDF documents"`.
 
 Pressing **`Return`** (`Enter`) generates the PDF certificates and, provided a writable USB drive is plugged in (such as your ShredOS boot drive), automatically saves the following files to it:
-* PDF erasure certificates
+* [PDF erasure certificates](https://shredos.com/pdf-certificates.html)
 * `nwipe` session log files
 * Kernel `dmesg` diagnostic data
 * `nwipe.conf` and `nwipe_customers.csv` configuration files
